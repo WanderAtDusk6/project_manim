@@ -1,0 +1,19 @@
+[project]
+name = "project-manim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "manim>=0.19.2",
+    "manim-beanim",
+    "manim-slides[pyside6-full]>=5.1.9",
+    "manimgl>=1.7.2",
+]
+
+[tool.uv.sources]
+manim-beanim = { git = "https://github.com/PanoPepino/beanim.git" }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tsubasa_studio"]
