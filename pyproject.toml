@@ -9,10 +9,23 @@ dependencies = [
     "manim-beanim",
     "manim-slides[pyside6-full]>=5.1.9",
     "manimgl>=1.7.2",
+    # "tsubasa-studio",
 ]
 
 [tool.uv.sources]
 manim-beanim = { git = "https://github.com/PanoPepino/beanim.git" }
+# tsubasa-studio = { workspace = true, editable = true }
+
+# [tool.uv.workspace]
+# members = ["src/tsubasa_studio"]
+# tsubasa_studio = { path = "./tsubasa_studio" }
+
+
+# 上面是uv的设置，下面是
+### 
+# [tool.setuptools.packages.find]
+# where = ["src"]
+# include = ["tsubasa_studio"]
 
 [tool.setuptools.packages.find]
 where = ["."]

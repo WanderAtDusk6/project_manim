@@ -1,5 +1,6 @@
 {
     "terminal.integrated.env.windows": {
         "PYTHONPATH": "${workspaceFolder}"
-    }
+    },
+    "manim-sideview.defaultManimPath": "D:\\projects\\tsubasa_studio\\project_manim\\.venv\\Scripts\\manim.exe"
 }
